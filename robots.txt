@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://go2work.in/sitemap.xml
